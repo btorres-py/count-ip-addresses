@@ -1,19 +1,14 @@
 # Count IP Addresses
 
-Solución en Python al ejercicio "Count IP Addresses" (Codewars, 5 kyu).
+Solución en Python al ejercicio "Count IP Addresses" (Codewars).
 
 ## Problema
-Dadas dos direcciones IPv4, devolver la cantidad de direcciones entre ellas,
-incluyendo la primera y excluyendo la última.
+Dadas dos direcciones IPv4, devolver la cantidad de direcciones entre ellas, incluyendo la primera y excluyendo la última.
 
 ## Solución
-Cada IPv4 se convierte en un número entero, tomando cada octeto como un
-"dígito" en base 256:
+Cada IPv4 se convierte en un número entero, tomando cada octeto como un "dígito" en base 256:
 
-    a.b.c.d = a*256^3 + b*256^2 + c*256 + d
-
-La cantidad de direcciones entre dos IP es la diferencia entre sus valores
-numéricos.
+La cantidad de direcciones entre dos IP es la diferencia entre sus valores numéricos.
 
 ## Cómo ejecutarlo
     python count_ip_addresses.py
